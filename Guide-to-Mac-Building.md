@@ -36,10 +36,15 @@ $ export PATH=~/tmp/<qt folder>/bin/:$PATH
 
 9. Now `cd` to the directory containing the Huggle source files you downloaded and enter the "huggle" folder.
 
-10. Run `qmake -spec macx-g++ -config release && make`
+10. If you have cmake you can run ./configure --qt4 if not, do this:
+```
+sh update.sh
+cp definitions_prod.hpp definitions.hpp
+```
+11. Run `qmake -spec macx-g++ -config release && make`
 
-11. Find the new `Huggle.app` in the folder (possibly in the "bin" folder, or another)
+12. Find the new `Huggle.app` in the folder (possibly in the "bin" folder, or another)
 
-12. Run `macdeployqt Huggle.app -verbose=2 -dmg`
+13. Run `macdeployqt Huggle.app -verbose=2 -dmg`
 
-13. DONE! You have a nice DMG with Huggle.app inside it, all packaged with Qt.
+14. DONE! You have a nice DMG with Huggle.app inside it, all packaged with Qt.
