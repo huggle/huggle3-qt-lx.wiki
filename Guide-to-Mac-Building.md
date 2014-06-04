@@ -11,12 +11,15 @@ $ tar -xzf ~/Downloads/qtfilename.tar.gz
 3. cd into the newly created folder with the extracted Qt source in.
 
 4. ./configure -framework -release -opensource -webkit -prefix $PWD
+
 Note: This takes a while!
 
 5. make -j3 sub-src
+
 NOTE: DO NOT "make install"
 
 6. Now we need to add to PATH so run:
+
 export PATH=~/tmp/QtFolderHere/bin/:$PATH
 
 7. cd to tools/macdeployqt
