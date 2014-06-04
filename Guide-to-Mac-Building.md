@@ -1,8 +1,11 @@
 1. Make sure you have the latest version of Qt 4.8 from http://qt-project.org/downloads. Don't use the Qt from MacPorts/Homebrew
 
 2. Open Terminal:
+
 $ mkdir ~/tmp
+
 $ cd ~/tmp
+
 $ tar -xzf ~/Downloads/qt-everywhere-opensource-src-<latest stable>.tar.gz 
 
 3. cd into the newly created folder with the extracted Qt source in.
