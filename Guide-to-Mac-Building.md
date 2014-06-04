@@ -6,7 +6,7 @@ $ mkdir ~/tmp
 
 $ cd ~/tmp
 
-$ tar -xzf ~/Downloads/qt-everywhere-opensource-src-<latest stable>.tar.gz 
+$ tar -xzf ~/Downloads/qtfilename.tar.gz 
 
 3. cd into the newly created folder with the extracted Qt source in.
 
