@@ -41,6 +41,7 @@ $ export PATH=~/tmp/<qt folder>/bin/:$PATH
 sh update.sh
 cp definitions_prod.hpp definitions.hpp
 ```
+
 11. Run `qmake -spec macx-g++ -config release && make`
 
 12. Find the new `Huggle.app` in the folder (possibly in the "bin" folder, or another)
