@@ -37,7 +37,8 @@ $ export PATH=~/tmp/<qt folder>/bin/:$PATH
 9. Now `cd` to the directory containing the Huggle source files you downloaded and enter the "huggle" folder.
 
 10. If you have cmake you can run ./configure --qt4 if not, do this:
-```
+ 
+ ```
 sh update.sh
 cp definitions_prod.hpp definitions.hpp
 ```
