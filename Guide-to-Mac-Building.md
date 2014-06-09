@@ -49,4 +49,4 @@ cp definitions_prod.hpp definitions.hpp
 
 13. Run `macdeployqt Huggle.app -verbose=2 -dmg`
 
-14. DONE! You have a nice DMG with Huggle.app inside it, all packaged with Qt.
+14. DONE! You will now find Huggle.dmg in the folder, this contains a Huggle.app which has been modified to have Qt packaged in.
