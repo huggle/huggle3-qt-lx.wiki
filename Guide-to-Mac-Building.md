@@ -1,4 +1,4 @@
-# Petr Bena version (brew one) recommended for newbies
+# Simple version (brew one) recommended for newbies
 1. Install xcode (it's huge, I know, but needed)
 2. Install brew (http://brew.sh/)
 3. Run: `brew install --verbose gcc` and `brew install cmake`
@@ -8,7 +8,7 @@
 7. `cd huggle_release`
 8. `make`
 
-# Rich Smith version (one we use for packaging)
+# Proper version (one we use for packaging)
 1. Make sure you have the latest source version of Qt 4.8 from [the Qt downloads page](http://qt-project.org/downloads). _Don't use the Qt from MacPorts/Homebrew or the Mac Package from Qt._
 
 2. Open Terminal and execute the following commands:
