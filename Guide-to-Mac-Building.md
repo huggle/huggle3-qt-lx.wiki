@@ -1,7 +1,7 @@
 # Petr Bena version (brew one) recommended for newbies
 1. Install xcode (it's huge, I know, but needed)
 2. Install brew (http://brew.sh/)
-3. Run: brew install --verbose gcc
+3. Run: `brew install --verbose gcc` and `brew install cmake`
 4. Download latest huggle source code, or you can `brew install git` and run `git clone http://github.com/huggle/huggle3-qt-lx`
 5. Download and install Qt 4 from qt-project.org, it must be Qt4 not Qt5, that one is broken
 6. Configure huggle by entering `cd huggle3-qt-lx/huggle` and running `./configure --qt4`
