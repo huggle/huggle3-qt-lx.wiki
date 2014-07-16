@@ -1,3 +1,14 @@
+# Petr Bena version (brew one) recommended for newbies
+1. Install xcode (it's huge, I know, but needed)
+2. Install brew (http://brew.sh/)
+3. Run: brew install --verbose gcc
+4. Download latest huggle source code, or you can `brew install git` and run `git clone http://github.com/huggle/huggle3-qt-lx`
+5. Download and install Qt 4 from qt-project.org, it must be Qt4 not Qt5, that one is broken
+6. Configure huggle by entering `cd huggle3-qt-lx/huggle` and running `./configure --qt4`
+7. `cd huggle_release`
+8. `make`
+
+# Rich Smith version (one we use for packaging)
 1. Make sure you have the latest source version of Qt 4.8 from [the Qt downloads page](http://qt-project.org/downloads). _Don't use the Qt from MacPorts/Homebrew or the Mac Package from Qt._
 
 2. Open Terminal and execute the following commands:
