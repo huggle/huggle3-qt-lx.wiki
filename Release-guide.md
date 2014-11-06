@@ -9,6 +9,11 @@
 * Create a release on github by editing the tag
 * Build version for windows, linux and Mac, upload the packages, except for linux on github
 
+## Windows
+Make sure to run ./update.sh so that version.txt contains last version, double check that! Do this after you push to git
+
+Don't forget to increment version in NSI file
+
 # After-party
 * Increment Template:Huggle/Version
 * Update download links on meta:Huggle/Download
