@@ -7,7 +7,7 @@
 * git tag -a <version> (git tag -a 3.1.2)
 * git push origin <version>
 * Create a release on github by editing the tag
-* Build version for windows, linux and Mac, upload the packages, except for linux on github
+* Build version for windows, linux and Mac (Poke Rich), upload the packages, except for linux on github
 
 ## Windows
 Make sure to run ./update.sh so that version.txt contains last version, double check that! Do this after you push to git
