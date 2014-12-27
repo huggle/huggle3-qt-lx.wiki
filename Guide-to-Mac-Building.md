@@ -11,6 +11,8 @@
 # Proper version (one we use for packaging)
 _If you already have Qt, make sure it's in PATH (step 6) and skip to step 9._
 
+0. Install XCode from the Mac App Store
+
 1. Make sure you have the latest source version of Qt 4.8 from [the Qt downloads page](http://qt-project.org/downloads). _Don't use the Qt from MacPorts/Homebrew or the Mac Package from Qt._
 
 2. Open Terminal and execute the following commands:
