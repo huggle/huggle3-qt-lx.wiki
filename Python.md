@@ -1,5 +1,7 @@
 Introduction to python programming with huggle. This page describes how you can use python with huggle, it's intended for people with basic understanding of python. In order to use python in huggle, you need to compile it with python support.
 
+Please keep in mind that as local community of users strictly demanded python 3 or newer to be implemented into huggle, which isn't very well supported by many operating systems, precompiled huggle packages for linux and MacOS were not compiled with python support. If you are running huggle on MacOS or linux you have to download and install python3 development files and compile it yourself.
+
 # Writing simple hello world extension
 
 Huggle with python support contains API that can be used to call arbitrary C++ functions that are contained inside of huggle, every extension is a python module that can contain "override" functions that serve as hooks to various events inside of huggle, the most simple hello world application could look like this:
