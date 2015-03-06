@@ -25,3 +25,23 @@ This will write "Hello world!" to huggle system log after successful login to hu
 List of all huggle API's together with documentation is located here: https://github.com/huggle/huggle3-qt-lx/blob/master/documentation/huggle.py
 
 List of all huggle hooks together with documentation is located here: https://github.com/huggle/huggle3-qt-lx/blob/master/documentation/python.md
+
+== Marshalling data types ==
+
+Huggle python library contains a number of special classes that are used in huggle code, you can find them here: todo
+
+Huggle internal functions unfortunatelly can't pass instances of python classes as arguments this is not yet supported by python C api's.
+
+For this reason all C++ objects are turned into "hashes of hashes", special structures that consist of hash tables that either contain values or other hash tables that describe the C++ serialized object. You probably don't want to work with this and for that reason we have a special class called "Marshalling" inside of huggle namespace that handle marshalling of these serialized C++ classes into python classes.
+
+For example:
+
+```
+def hook_good_edit(edit):
+    # edit is C++ serialized class, now we turn it into python class huggle.WikiEdit using this:
+    e = huggle.Marshalling.mWikiEdit(edit)
+    # e is now a python class
+    huggle.warning_log(e.Page.PageName);
+```
+
+This marshalling class contains functions with same name as target python classes prefixed with m. For example if you wanted to marshall C++ WikiSite class into python, you would call huggle.Marshalling.mWikiSite(site)
