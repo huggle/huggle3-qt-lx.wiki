@@ -4,7 +4,7 @@ Please keep in mind that as local community of users strictly demanded python 3 
 
 # Writing simple hello world extension
 
-Huggle with python support contains API that can be used to call arbitrary C++ functions that are contained inside of huggle, every extension is a python module that can contain "override" functions that serve as hooks to various events inside of huggle, the most simple hello world application could look like this:
+Huggle with python support contains API that can be used to call arbitrary C++ functions that are contained inside of huggle. These functions are all located in a namespace "huggle". Every extension can also contain "override" functions that serve as hooks to various events inside of huggle, the most simple hello world application could look like this:
 
 ```
 import huggle
