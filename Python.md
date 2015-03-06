@@ -26,7 +26,7 @@ List of all huggle API's together with documentation is located here: https://gi
 
 List of all huggle hooks together with documentation is located here: https://github.com/huggle/huggle3-qt-lx/blob/master/documentation/python.md
 
-== Marshalling data types ==
+# Marshalling data types
 
 Huggle python library contains a number of special classes that are used in huggle code, you can find them here: todo
 
