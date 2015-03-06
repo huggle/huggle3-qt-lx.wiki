@@ -7,6 +7,15 @@ Huggle with python support contains API that can be used to call arbitrary C++ f
 ```
 import huggle
 
+def get_author():
+    return "Petr Bena";
+def get_version():
+    return "1.0.0.0";
+def get_description():
+    return "This extension will say Hello world when you login to huggle";
+def get_minimal_huggle_version():
+    return "3.1.10";
+
 def hook_main_window_is_loaded:
     huggle.log("Hello world!")
 ```
