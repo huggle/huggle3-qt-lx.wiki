@@ -30,7 +30,7 @@ List of all huggle hooks together with documentation is located here: https://gi
 
 Huggle python library contains a number of special classes that are used in huggle code, you can find them here: todo
 
-Huggle internal functions unfortunatelly can't pass instances of python classes as arguments this is not yet supported by python C api's.
+Huggle internal functions unfortunatelly can't pass instances of python classes as arguments. This is not yet supported by python C api's.
 
 For this reason all C++ objects are turned into "hashes of hashes", special structures that consist of hash tables that either contain values or other hash tables that describe the C++ serialized object. You probably don't want to work with this and for that reason we have a special class called "Marshalling" inside of huggle namespace that handle marshalling of these serialized C++ classes into python classes.
 
