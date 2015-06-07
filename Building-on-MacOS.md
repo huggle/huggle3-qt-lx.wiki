@@ -1,7 +1,7 @@
 # Official packaging
 1. Install xcode, git and Qt 5.4
 2. Clone repository into ~/Documents/huggle3-qt-lx
-3. Open huggle3-qt-lx/huggle/MacOS in terminal
+3. Open huggle3-qt-lx/MacOS in terminal
 4. Start ./release.sh with parameter that points to Qt installation, for example:
 
 ```
