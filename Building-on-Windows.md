@@ -5,7 +5,7 @@
 * Download NSIS
 * Download OpenSSL and Visual C++ Redistributables from https://slproweb.com/products/Win32OpenSSL.html
 * Visual Studio redistributables for both x86 and x86_64 from http://www.microsoft.com/en-us/download/details.aspx?id=40784 (if you have visual studio 2013, if not get redistributables for version you are going to use)
-* Enable powershell (run Set-ExecutionPolicy unrestricted as administrator in power shell)
+* Enable powershell (run `Set-ExecutionPolicy unrestricted` as administrator in power shell)
 
 ## How to
 Open huggle3-qt-lx/windows and run release.ps1 it may fail, if it happens it would show a clear error that tells you what is wrong and how to fix it. Follow that.
