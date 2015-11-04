@@ -8,7 +8,7 @@
 * Enable powershell (run `Set-ExecutionPolicy unrestricted` as administrator in power shell)
 
 ## How to
-Open huggle3-qt-lx/windows and run release.ps1 it may fail, if it happens it would show a clear error that tells you what is wrong and how to fix it. Follow that.
+Open huggle3-qt-lx/windows and run `release.ps1`, despite it may fail. In case that happens, it would show a clear error that tells you what is wrong and how to fix it. Follow that.
 
 Once you build x86 version, you can open windows64 folder and run pack.ps1, that would build a setup for 64 bit huggle
 
