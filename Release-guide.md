@@ -9,6 +9,8 @@
 * Create a release on github by editing the tag
 * Build version for windows, linux and Mac (Poke Rich), upload the packages, except for linux on github
 
+DELETE OLD DEFINITIONS FILE SO THAT NEW VERSION IS VISIBLE IN PROGRAM
+
 ## Windows
 Make sure to run ./update.sh so that version.txt contains last version, double check that! Do this after you push to git
 
