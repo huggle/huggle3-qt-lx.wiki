@@ -6,17 +6,17 @@ Please keep in mind that as local community of users strictly demanded python 3 
 
 Huggle with python support contains API that can be used to call arbitrary C++ functions that are contained inside of huggle. These functions are all located in a namespace "huggle". Every extension can also contain "override" functions that serve as hooks to various events inside of huggle, the most simple hello world application could look like this:
 
-```
+```python
 import huggle
 
 def get_author():
-    return "Petr Bena";
+    return "Petr Bena"
 def get_version():
-    return "1.0.0.0";
+    return "1.0.0.0"
 def get_description():
-    return "This extension will say Hello world when you login to huggle";
+    return "This extension will say Hello world when you login to huggle"
 def get_minimal_huggle_version():
-    return "3.1.10";
+    return "3.1.10"
 
 def hook_main_window_is_loaded:
     huggle.log("Hello world!")
@@ -38,12 +38,12 @@ For this reason all C++ objects are turned into "hashes of hashes", special stru
 
 For example:
 
-```
+```python
 def hook_good_edit(edit):
     # edit is C++ serialized class, now we turn it into python class huggle.WikiEdit using this:
     e = huggle.Marshalling.mWikiEdit(edit)
     # e is now a python class
-    huggle.warning_log(e.Page.PageName);
+    huggle.warning_log(e.Page.PageName)
 ```
 
 This marshalling class contains functions with same name as target python classes prefixed with m. For example if you wanted to marshall C++ WikiSite class into python, you would call huggle.Marshalling.mWikiSite(site)
