@@ -1,5 +1,5 @@
 # Official packaging
-1. Install xcode, git and Qt 5.4
+1. Install xcode, git and Qt 5.4.  Qt 5.8 is required for building on MacOS Sierra, according to [T156989](https://phabricator.wikimedia.org/T156989)
 2. Clone repository into ~/Documents/huggle3-qt-lx
 3. Open huggle3-qt-lx/MacOS in terminal
 4. Start ./release.sh with parameter that points to Qt installation, for example:
