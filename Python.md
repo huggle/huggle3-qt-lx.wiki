@@ -1,6 +1,12 @@
 Introduction to python programming with huggle. This page describes how you can use python with huggle, it's intended for people with basic understanding of python. In order to use python in huggle, you need to compile it with python support.
 
-Please keep in mind that as local community of users strictly demanded python 3 or newer to be implemented into huggle, which isn't very well supported by many operating systems, precompiled huggle packages for linux and MacOS were not compiled with python support. If you are running huggle on MacOS or linux you have to download and install python3 development files and compile it yourself.
+**IMPORTANT: Support for python in Huggle is still in its cradle. The documentation is lacking, and if you want to use its python engine to full extent, you will need to read the source code, in order to see all available functions. These pages contain most information:**
+
+* Python interface: https://github.com/huggle/huggle3-qt-lx/blob/master/documentation/huggle.py
+* Source code of python engine: https://github.com/huggle/huggle3-qt-lx/blob/master/huggle/pythonengine.cpp
+* Source code of python marshalling: https://github.com/huggle/huggle3-qt-lx/blob/master/huggle/Resources/Python/definitions.py
+
+Please keep in mind that as local community of users strictly demanded python 3 or newer to be implemented into huggle, which isn't very well supported by many operating systems, precompiled huggle packages for linux, Windows and MacOS were not compiled with python support. If you are running huggle on these platforms, you have to download and install python3 development files and compile it yourself.
 
 # Writing simple hello world extension
 
