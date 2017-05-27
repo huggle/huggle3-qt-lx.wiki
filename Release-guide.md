@@ -1,5 +1,5 @@
 # Before release
-* Open bugzilla and check that there is 0 open release blocker bugs
+* Open phabricator and check that there is no open release blocker bugs
 * Verify if there is no information about current issues found by testers
 * Make sure there is no new bug that was introduced since last release, preferably run huggle yourself for few hours so that you can be sure it works
 
@@ -7,7 +7,7 @@
 * git tag -a <version> (git tag -a 3.1.2)
 * git push origin <version>
 * Create a release on github by editing the tag
-* Build version for windows, linux and Mac (Poke Rich), upload the packages, except for linux on github
+* Build version for windows, linux and Mac (Poke Rich), upload the packages, except for linux, on Github
 
 DELETE OLD DEFINITIONS FILE SO THAT NEW VERSION IS VISIBLE IN PROGRAM
 
@@ -20,6 +20,6 @@ Don't forget to increment version in NSI file
 * Increment Template:Huggle/Version
 * Update download links on meta:Huggle/Download
 * Update changelog links
-* Increment last version on updater, but only once all uploads work
+* Increment last version on toolslabs updater, but only once all uploads work
 * Update #huggle
-* Have some vodka!
+* Have some vodka !!!
