@@ -10,7 +10,6 @@ Because we currently distribute binaries for ubuntu only, and this is primarily 
 * Install ubuntu 16.04 to virtual box, this process will probably install big amount of packages you may not want to have on your PC
 * apt-get install git snapcraft
 * Checkout huggle repo
-* Go to linux/snap folder
-* Execute generate_snap.sh
+* Run snapcraft inside of repository root
 
 That will produce huggle snap package that should be deployable to any GNU/Linux that support snaps
