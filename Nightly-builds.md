@@ -8,9 +8,7 @@ Every single commit to master branch gets built by AppVeyor and uploaded to a FT
 
 These builds are 64 bit. If you want to run this nightly build:
 
-1) Copy your existing Huggle installation somewhere, it's located in Program Files
-2) Remove all extensions from it (wipe extensions folder)
-3) Overwrite all files with that what you find in the build folder, usually all .exe and .dll files
-4) Run huggle.exe to start nightly build version
+1) If you didn't do that yet, install huggle x64 in your PC, that will also install all packages you need to run it
+2) Download nightly build from https://petr.insw.cz/huggle/nightly
+3) Unzip it somewhere and start huggle.exe
 
-Link to nightly build repository is at https://petr.insw.cz/huggle/nightly
