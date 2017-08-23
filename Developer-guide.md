@@ -4,14 +4,14 @@ This is a guide that may help developers who are new to huggle project. Before y
 
 In order to develop huggle you should understand C/C++, HTML and MediaWiki
 
-First of all, you should run huggle with parameter --help - that will show you some options that as a developer you would use very often, especially these 2:
+First of all you need to understand how to compile Huggle. It uses several 3rd libraries and modules that are all linked as git submodules, so make sure you always do a recursive clone. There are multiple guides based on your OS, see menu of this wiki for links. Once you can build huggle to a working binary, you should run it with parameter --help - that will show you some options that as a developer you would use very often, especially these 2:
 
 * -v: increases verbosity, you want to start huggle with this option every time you are debugging it
 * --qd: dump RAW traffic between mediawiki and huggle
 
 # Where to start
 
-Huggle is talking to MediaWiki through APIs using so called queries, there is a number of query types in huggle, they are all inherited from base type `Query`. Most often you will see instances of `ApiQuery`. The query objects make it very simple for developer to use API in order to asynchronously retrieve some data from a wiki.
+Huggle is a web browser (or sometimes called diff-browser). It's talking to MediaWiki through APIs using so called queries, there is a number of query types in huggle, they are all inherited from base type `Query`. Most often you will see instances of `ApiQuery`. The query objects make it very simple for developer to use API in order to asynchronously retrieve some data from a wiki, or they can be used to call simple arbitrary web-requests.
 
 # Garbage collector
 
