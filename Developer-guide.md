@@ -1,6 +1,6 @@
 This is a guide that may help developers who are new to huggle project. Before you decide to jump into huggle development, you should get yourself familiar with huggle, at least by installing it and running it.
 
-**Before you start writing Huggle code, make sure to read https://github.com/huggle/huggle3-qt-lx/blob/master/documentation/CodingStyle.txt**
+**Before you start writing Huggle code, make sure to read [Coding style](https://github.com/huggle/huggle3-qt-lx/blob/master/documentation/CodingStyle.txt)**
 
 In order to develop huggle you should understand C/C++, HTML and MediaWiki
 
