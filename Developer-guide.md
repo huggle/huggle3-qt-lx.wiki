@@ -22,3 +22,11 @@ There is a garbage collector in huggle called just `GC`. You may not need to dir
 * Managed collectable
 
 Unmanaged objects are always manually handled by a programer. If you create an instance of collectable, it may, or may not be (depending on its constructor) become managed.
+
+# Members of "developers" and users with permissions for direct push
+
+It's generally not recommended to push directly to master branch, although it's a common practice. The reason why it's common practice is that there is only few active developers and thus it's sometimes impossible to review every pull request in reasonable amount of time in order to make the development swift and efficient.
+
+That being said, if you are doing any change that is not trivial (modification of typos in text, localization, non-code files, readmes etc, minor code cleanups) you should create a separate branch and open a pull request for it, so that other project members have a chance to review it. Don't forget to request review.
+
+If nobody pays attention to it, you can merge it yourself.
