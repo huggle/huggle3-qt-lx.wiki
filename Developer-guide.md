@@ -4,7 +4,7 @@ This is a guide that may help developers who are new to huggle project. Before y
 
 In order to develop huggle you should understand C/C++, HTML and MediaWiki
 
-**TIP:** Save yourself troubles with set up of development IDE for Huggle, and download our ready-to-go preinstalled Ubuntu VM which is preconfigured for Huggle development, see [[Portable development environment]]
+**TIP:** Save yourself troubles with set up of development IDE for Huggle, and download our ready-to-go preinstalled VM which is preconfigured for Huggle development, see [[Portable development environment in Ubuntu]]
 
 First of all you need to understand how to compile Huggle. It uses several 3rd libraries and modules that are all linked as git submodules, so make sure you always do a recursive clone. There are multiple guides based on your OS, see menu of this wiki for links. Once you can build huggle to a working binary, you should run it with parameter --help - that will show you some options that as a developer you would use very often, especially these 2:
 
