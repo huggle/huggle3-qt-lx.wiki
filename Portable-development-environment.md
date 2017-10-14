@@ -20,39 +20,33 @@ The image has about 3GB in size.
 # Setup
 You need a VirtualBox in order to launch this, you can download it for free here: https://www.virtualbox.org/
 
-Once it's installed, just click `File` -> `Import` appliance and import the .ova file, then you can start the VM. Once the VM is booted up, you can simply just start the _QtCreator_ (in side bar) and Huggle will be in list of lasts open projects.
+Once it's installed, just click `File` -> `Import appliance` and import the .ova file, then you can start the VM. Once the VM is booted up, you can simply just start the _QtCreator_ (in side bar) and Huggle will be in list of lasts open projects.
 
 Clicking it will open an IDE which is ready to compile and run Huggle.
 
 # Sending your changes to us
-First of all, fork this Huggle repository - it's on Github from your web browser, at http://github.com/huggle/huggle3-qt-lx. Logged into Github, just press `Fork` on the to right of the repository page.
+First of all, fork this Huggle repository. Logged into GitHub, just press `Fork` on the to right of the repository page.
 
-Once you have it forked on your Github profile, then you can use git to create a new branch and upload it to your fork. There is git preinstalled, so all you need to do is open a terminal (it's in side bar) and navigate to Huggle repository (use these commands):
+Once you have it forked on your GitHub profile, then you can use git to create a new branch and upload it to your fork. There is git preinstalled in Huggle VM, so all you need to do is open a terminal (it's in side bar) and navigate to Huggle repository (use these commands):
 
 ```
-# better is to create a backup
+# Make a backup
 cp -r ~/Documents/huggle3-qt-lx ~/Documents/backup_`date +%Y%m%d%H%M%S`
 cd ~/Documents/huggle3-qt-lx
-# Now, this will open a simple editor
+# Now, this will open a simple to use editor
 gedit .git/config
 ```
-
 In text editor, replace this part of text:
-
 ```
 [remote "origin"]
     url = https://github.com/huggle/huggle3-qt-lx
 ```
-
 With this, where obviously username is yours ;)
-
 ```
 [remote "origin"]
     url = https://github.com/<your username>/huggle3-qt-lx
 ```
-
 Then execute these commands:
-
 ```
 # Set up git first, don't forget to change these values
 git config --global user.name "Your username"
