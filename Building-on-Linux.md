@@ -13,7 +13,8 @@ make
 
 # Other distros
 * Download Qt 5.7 or newer: https://www.qt.io/download-open-source
-* Install it
+* Download CMake: https://cmake.org/download/
+* Install both
 * Open huggle repo/huggle
 ```
 ./configure --extension --web-engine --qtpath <path_to_your_qt> --qt5
