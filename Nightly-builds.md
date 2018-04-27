@@ -3,6 +3,8 @@ We have nightly builds provided by several providers:
 # Linux - Canonical
 Packages: https://build.snapcraft.io/user/huggle/huggle3-qt-lx
 
+You can simply do `sudo snap install --edge huggle` to get latest nightly build installed
+
 # Windows - AppVeyor
 Every single commit to master branch gets built by AppVeyor and uploaded to a FTP server hosted by insw.cz. These uploads contain only crucial Huggle components, not any 3rd libraries to save space and to avoid issues with licensing.
 
