@@ -1,7 +1,7 @@
 We have nightly builds provided by several providers:
 
 # Linux - Canonical
-This is a work in progress, in future we will use build.snapcraft.io to get a new snap for every single commit
+Packages: https://build.snapcraft.io/user/huggle/huggle3-qt-lx
 
 # Windows - AppVeyor
 Every single commit to master branch gets built by AppVeyor and uploaded to a FTP server hosted by insw.cz. These uploads contain only crucial Huggle components, not any 3rd libraries to save space and to avoid issues with licensing.
