@@ -4,18 +4,16 @@
 ```
 # Audio may be enabled if you have all required packages
 ./configure --extension --no-audio
-cd release
+cd release/huggle
 make
 ```
 
 # Other distros
-* Download Qt 5.7 or newer: https://www.qt.io/download-open-source
-* Download CMake: https://cmake.org/download/
-* Install both
-* Open huggle repo/huggle
+* Download and install Qt 5.7 or newer: https://www.qt.io/download-open-source
+* Download and install CMake: https://cmake.org/download/
 ```
 ./configure --extension --web-engine --qtpath <path_to_your_qt>
-cd huggle_release
+cd release/huggle
 make
 ```
 Note: qtpath is path to root folder of Qt version you want, for example ~/Qt/qt5.7_gcc/
