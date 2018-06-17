@@ -4,4 +4,4 @@ They are stored as string in localization files, so they can be easily translate
 
 Create a merge request that contain a commit:
 
-1. Add in `src/huggle_l10n/Localization/en.xml` file a new key `<string name="tip999">`, the n+1 number
+1. Add in `src/huggle_l10n/Localization/en.xml` a new key `<string name="tipN">`, where N is the next tip number
