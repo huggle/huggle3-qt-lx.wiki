@@ -6,7 +6,7 @@
 4. Start ./release.sh with parameter that points to Qt installation, for example:
 
 ```
-./release.sh ~/Qt5.4.1/5.4/clang_64/
+./release.sh ~/Qt5.4.1/5.4/clang_64
 ```
 
 Produced .dmg file will be in folder "package" it should be production version that we use for official releases
