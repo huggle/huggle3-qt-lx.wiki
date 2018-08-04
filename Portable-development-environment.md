@@ -12,8 +12,8 @@ This way you can jump into development really fast.
 
 You can download the VM image from one of these links
 
-* http://download.wmflabs.org/huggle.ova ([alternate](https://tools-static.wmflabs.org/huggle/huggle.ova)) (USA)
-* http://petr.insw.cz/huggle/huggle.ova (EU)
+* http://petr.insw.cz/huggle/huggle.ova - recommended (EU)
+* http://download.wmflabs.org/huggle.ova - **obsolete** ([alternate](https://tools-static.wmflabs.org/huggle/huggle.ova)) (USA)
 
 The image has about 3GB in size.
 
