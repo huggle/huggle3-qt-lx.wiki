@@ -26,6 +26,7 @@ Don't forget to increment version in NSI file
 
 # After-party
 * Increment Template:Huggle/Version
+** https://en.wikipedia.org/w/index.php?title=Template:Huggle/Version&action=edit
 * Update download links on meta:Huggle/Download
 * Update changelog links
 * Increment last version on toolslabs updater, but only once all uploads work
