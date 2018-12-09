@@ -10,11 +10,17 @@
 * Build version for windows, linux and Mac (Poke Rich), upload the packages, except for linux, on Github
 * Create .tar.gz:
 ```bash
+v=3.4.6
 cd /tmp
 git clone --recursive https://github.com/huggle/huggle3-qt-lx
-mv huggle3-qt-lx huggle_<version>
-rm -rf huggle_<version>/.git
-tar -zcf huggle_version.tar.gz huggle_version
+mv huggle3-qt-lx "huggle_$v"
+# Make life of people who don't read docs easier
+cd "huggle_$v"/src/huggle_core
+cp definitions_prod.hpp definitions.hpp
+sh update.sh
+cd -
+rm -rf "huggle_$v"/.git
+tar -zcf "huggle_$v".tar.gz "huggle_$v"
 ```
 
 DELETE OLD DEFINITIONS FILE SO THAT NEW VERSION IS VISIBLE IN PROGRAM
