@@ -9,7 +9,7 @@
 * Create a release on github by editing the tag
 * Build version for windows, linux and Mac (Poke Rich), upload the packages, except for linux, on Github
 * Create .tar.gz:
-```
+```bash
 cd /tmp
 git clone --recursive https://github.com/huggle/huggle3-qt-lx
 mv huggle3-qt-lx huggle_<version>
