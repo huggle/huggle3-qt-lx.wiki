@@ -8,6 +8,14 @@
 * git push origin <version>
 * Create a release on github by editing the tag
 * Build version for windows, linux and Mac (Poke Rich), upload the packages, except for linux, on Github
+* Create .tar.gz:
+```
+cd /tmp
+git clone --recursive https://github.com/huggle/huggle3-qt-lx
+mv huggle3-qt-lx huggle_<version>
+rm -rf huggle_<version>/.git
+tar -zcf huggle_version.tar.gz huggle_version
+```
 
 DELETE OLD DEFINITIONS FILE SO THAT NEW VERSION IS VISIBLE IN PROGRAM
 
