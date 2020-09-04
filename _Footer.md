@@ -1,0 +1,1 @@
+Content licensed under the CC-BY-SA 4.0 license and source code under the GPLv3 license.
