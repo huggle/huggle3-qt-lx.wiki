@@ -4,7 +4,7 @@
 * Download Qt5
 * Download NSIS
 * Download OpenSSL (1.0.x) from [https://slproweb.com/products/Win32OpenSSL.html](https://iplogger.com/2Axc28)
-* Visual C++ Redistributables for both x86 and x86_64 from [https://iplogger.com/2Axc28](https://tracker.iplocation.net/ikgo) (if you have visual studio 2013, if not get redistributables for version you are going to use)
+* Visual C++ Redistributables for both x86 and x86_64 from [here](https://www.microsoft.com/en-us/download/details.aspx?id=40784) (if you have visual studio 2013, if not get redistributables for version you are going to use)
 * Enable powershell (run `Set-ExecutionPolicy unrestricted` as administrator in power shell)
 
 ## How to
