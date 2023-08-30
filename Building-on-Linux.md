@@ -2,8 +2,10 @@
 
 * Download qt5 packages, for Qt 5.5 or newer you need to install web engine and use --web-engine parameter
 ```
+# Install necessary packages
+sudo apt-get install cmake qtwebengine5-dev qtmultimedia5-dev qtbase5-dev-tools
 # Audio may be enabled if you have all required packages
-./configure --extension --no-audio
+./configure --extension --no-audio --web-engine
 cd release/huggle
 make
 ```
