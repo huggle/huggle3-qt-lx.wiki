@@ -39,4 +39,4 @@ Don't forget to increment version in NSI file
 * Update changelog links
 * Increment last version on toolslabs updater, but only once all uploads work
 * Update #huggle
-* Have some vodka !!!
+* Have some tea !!!
