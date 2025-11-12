@@ -30,6 +30,8 @@ Make sure to run ./update.sh so that version.txt contains last version, double c
 
 Don't forget to increment version in NSI file
 
+Good to know: If you need to compile with MSVC 2019 runtime, yaml-cpp won't work unless you checkout version 0.7.0 or something older than that
+
 # After-party
 * Increment Template:Huggle/Version
   * https://en.wikipedia.org/w/index.php?title=Template:Huggle/Version&action=edit
